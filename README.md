@@ -1,0 +1,2 @@
+# name_country_predict
+通过人名预测所属国家的nlp入门项目
